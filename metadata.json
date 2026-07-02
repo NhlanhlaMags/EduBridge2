@@ -1,0 +1,6 @@
+{
+  "name": "EduBridge",
+  "description": "An AI-powered school attendance and parent communication system built for South African schools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
